@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Timeline</h1>
+            <p>Лента постов с геопозицией</p>
+        </header>
+        
+        <main>
+            <div class="timeline" id="timeline">
+                <!-- Посты будут добавляться сюда динамически -->
+            </div>
+            
+            <div class="input-section">
+                <div class="input-group">
+                    <textarea 
+                        id="postInput" 
+                        placeholder="Введите текст поста и нажмите Enter..."
+                        rows="3"
+                    ></textarea>
+                    <button id="addPostBtn">Добавить пост</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Модальное окно для ввода координат -->
+    <div id="coordinateModal" class="modal">
+        <div class="modal-content">
+            <h3>Геолокация недоступна</h3>
+            <p>Пожалуйста, введите координаты вручную:</p>
+            <input 
+                type="text" 
+                id="coordinateInput" 
+                placeholder="Пример: 51.50851, -0.12572"
+            >
+            <div class="modal-buttons">
+                <button id="confirmCoordinates">Подтвердить</button>
+                <button id="cancelCoordinates">Отмена</button>
+            </div>
+            <div id="coordinateError" class="error-message"></div>
+        </div>
+    </div>
+</body>
+</html>
